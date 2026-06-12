@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metriky vysvetlené — Subten</title>
+  <meta name="description" content="Ako Subten počíta Sleep Score, Strain Score a Recovery Score? Kompletné vysvetlenie metrík a zdravotných upozornení vrátane všetkých prahových hodnôt.">
+  <meta name="apple-itunes-app" content="app-id=PLACEHOLDER">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://subten-app.eu/metriky.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Subten">
+  <meta property="og:title" content="Metriky vysvetlené — Subten">
+  <meta property="og:description" content="Žiadna čierna skrinka. Pozri sa, ako presne Subten počíta Sleep, Strain a Recovery Score.">
+  <meta property="og:url" content="https://subten-app.eu/metriky.html">
+  <meta property="og:locale" content="sk_SK">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">S</span>Subten</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="funkcie.html">Funkcie</a>
+      <a href="cennik.html">Cenník</a>
+      <a href="metriky.html" class="active">Metriky</a>
+      <a href="podpora.html">Podpora</a>
+      <a href="index.html#app-store" class="btn btn-primary btn-small">Stiahnuť</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Otvoriť menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero hero-sub hero-center">
+  <div class="container">
+    <h1>Metriky bez čiernej skrinky</h1>
+    <p class="lead">Iné aplikácie ti dajú číslo a čakajú, že mu budeš veriť. Subten ti presne ukáže, ako sa každé skóre počíta — pretože metrikám, ktorým rozumieš, môžeš aj dôverovať.</p>
+  </div>
+</section>
+
+<!-- SLEEP SCORE -->
+<section class="section" id="sleep-score">
+  <div class="container">
+    <div class="metric-hero-card sleep fade-in">
+      <span class="metric-range">0 – 100</span>
+      <h2>😴 Sleep Score</h2>
+      <p>Komplexné hodnotenie kvality spánku. Vychádza zo základu 50 bodov, ku ktorému sa pripočítavajú alebo odpočítavajú body podľa dĺžky spánku, spánkových fáz, okysličenia krvi a pokojového tepu počas noci.</p>
+    </div>
+
+    <h3 class="fade-in">Z čoho sa skladá</h3>
+    <div class="table-wrap mt-1 fade-in">
+      <table class="breakdown">
+        <thead>
+          <tr><th>Zložka</th><th>Podmienka</th><th>Body</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Základ</strong></td><td>Každý výpočet začína na</td><td class="pts neutral">50 bodov</td></tr>
+          <tr><td rowspan="5"><strong>Dĺžka spánku</strong></td><td>8 a viac hodín spánku</td><td class="pts plus">+30</td></tr>
+          <tr><td>7 hodín spánku</td><td class="pts plus">+20</td></tr>
+          <tr><td>6 hodín spánku</td><td class="pts plus">+10</td></tr>
+          <tr><td>Pod 6 hodín — lineárny pokles až po 4 hodiny</td><td class="pts minus">až −30</td></tr>
+          <tr><td>Menej ako 4 hodiny</td><td class="pts minus">−30</td></tr>
+          <tr><td rowspan="3"><strong>Spánkové fázy</strong></td><td>Hlboký spánok v ideálnom rozmedzí 15–25 %</td><td class="pts plus">+10</td></tr>
+          <tr><td>REM spánok v ideálnom rozmedzí 20–30 %</td><td class="pts plus">+10</td></tr>
+          <tr><td>Efektivita spánku 90 % a viac</td><td class="pts plus">+5</td></tr>
+          <tr><td rowspan="2"><strong>SpO₂ (okysličenie)</strong></td><td>96 % a viac</td><td class="pts plus">+5</td></tr>
+          <tr><td>Pod 92 %</td><td class="pts minus">−5</td></tr>
+          <tr><td rowspan="2"><strong>Pokojový tep v spánku</strong></td><td>Pod 55 úderov/min</td><td class="pts plus">+5</td></tr>
+          <tr><td>Nad 70 úderov/min</td><td class="pts minus">−5</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="mt-3 fade-in">Kategórie</h3>
+    <div class="cat-row fade-in">
+      <span class="cat-pill"><span class="dot green"></span>Výborný · 85–100</span>
+      <span class="cat-pill"><span class="dot purple"></span>Dobrý · 70–84</span>
+      <span class="cat-pill"><span class="dot amber"></span>Slabší · 50–69</span>
+      <span class="cat-pill"><span class="dot red"></span>Nedostatočný · 0–49</span>
+    </div>
+
+    <div class="callout purple mt-2 fade-in">
+      <strong>Prečo na spánku záleží</strong>
+      Spánok je základ regenerácie. Hlboký spánok obnovuje telo, REM fáza myseľ. Subten ti vďaka rozkladu skóre presne ukáže, ktorá zložka tvoj spánok ťahá dole — a na čom zapracovať.
+    </div>
+  </div>
+</section>
+
+<!-- STRAIN SCORE -->
+<section class="section section-soft" id="strain-score">
+  <div class="container">
+    <div class="metric-hero-card strain fade-in">
+      <span class="metric-range">0 – 21</span>
+      <h2>🔥 Strain Score</h2>
+      <p>Denná záťaž organizmu na stupnici 0–21, inšpirovaná prístupom WHOOP. Kombinuje aktívne kalórie, dĺžku tréningu a kroky, aby ti ukázala, koľko si dnes telu skutočne naložil.</p>
+    </div>
+
+    <h3 class="fade-in">Z čoho sa skladá</h3>
+    <div class="table-wrap mt-1 fade-in">
+      <table class="breakdown">
+        <thead>
+          <tr><th>Zložka</th><th>Výpočet</th><th>Maximum</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Aktívne kalórie</strong></td><td>spálené kalórie ÷ 100</td><td class="pts plus">max 10 bodov</td></tr>
+          <tr><td><strong>Dĺžka tréningu</strong></td><td>minúty tréningu ÷ 17</td><td class="pts plus">max 7 bodov</td></tr>
+          <tr><td><strong>Kroky</strong></td><td>počet krokov ÷ 5 000</td><td class="pts plus">max 4 body</td></tr>
+          <tr><td><strong>Korekcia pre nízky pokojový tep</strong></td><td>pokojový tep pod 55 úderov/min (trénované srdce zvláda záťaž efektívnejšie)</td><td class="pts neutral">× 0,95</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="mt-3 fade-in">Kategórie</h3>
+    <div class="cat-row fade-in">
+      <span class="cat-pill"><span class="dot red"></span>Maximálna záťaž · 18–21</span>
+      <span class="cat-pill"><span class="dot amber"></span>Vysoká · 14–18</span>
+      <span class="cat-pill"><span class="dot purple"></span>Stredná · 8–14</span>
+      <span class="cat-pill"><span class="dot green"></span>Nízka · 3–8</span>
+      <span class="cat-pill"><span class="dot gray"></span>Odpočinok · 0–3</span>
+    </div>
+
+    <div class="callout amber mt-2 fade-in">
+      <strong>Ako Strain Score používať</strong>
+      Vysoký strain nie je cieľ sám osebe. Zmysel dáva v kombinácii s Recovery Score: keď je telo pripravené, môžeš ísť do vysokej záťaže. Keď nie je, vysoký strain ťa len zbytočne vyčerpá. Subten ti pomôže záťaž dávkovať.
+    </div>
+  </div>
+</section>
+
+<!-- RECOVERY SCORE -->
+<section class="section" id="recovery-score">
+  <div class="container">
+    <div class="metric-hero-card recovery fade-in">
+      <span class="metric-range">0 – 100</span>
+      <h2>🔋 Recovery Score</h2>
+      <p>Odpoveď na jedinú otázku: je tvoje telo dnes pripravené na výkon? Vychádza zo základu 70 bodov a upravuje sa podľa spánku, variability srdcového tepu (HRV), pokojového tepu a včerajšej tréningovej záťaže.</p>
+    </div>
+
+    <h3 class="fade-in">Z čoho sa skladá</h3>
+    <div class="table-wrap mt-1 fade-in">
+      <table class="breakdown">
+        <thead>
+          <tr><th>Zložka</th><th>Podmienka</th><th>Body</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Základ</strong></td><td>Každý výpočet začína na</td><td class="pts neutral">70 bodov</td></tr>
+          <tr><td rowspan="2"><strong>Spánok</strong></td><td>Viac ako 7 hodín</td><td class="pts plus">až +20</td></tr>
+          <tr><td>Menej ako 7 hodín</td><td class="pts minus">až −25</td></tr>
+          <tr><td rowspan="2"><strong>HRV (variabilita tepu)</strong></td><td>S vybudovanou osobnou základňou (baseline)</td><td class="pts neutral">±20</td></tr>
+          <tr><td>Bez základne (prvé dni používania)</td><td class="pts neutral">±15</td></tr>
+          <tr><td rowspan="2"><strong>Pokojový tep</strong></td><td>Nad 65 úderov/min — penalizácia</td><td class="pts minus">až −20</td></tr>
+          <tr><td>Pod 50 úderov/min — bonus</td><td class="pts plus">až +10</td></tr>
+          <tr><td><strong>Včerajší tréning</strong></td><td>Náročný tréning predchádzajúci deň</td><td class="pts minus">−10</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="mt-3 fade-in">Kategórie</h3>
+    <div class="cat-row fade-in">
+      <span class="cat-pill"><span class="dot green"></span>Pripravený · 90–100</span>
+      <span class="cat-pill"><span class="dot green"></span>Výborná · 80–89</span>
+      <span class="cat-pill"><span class="dot purple"></span>Dobrá · 65–79</span>
+      <span class="cat-pill"><span class="dot amber"></span>Stredná · 50–64</span>
+      <span class="cat-pill"><span class="dot amber"></span>Nízka · 40–49</span>
+      <span class="cat-pill"><span class="dot red"></span>Odpočinok · 0–39</span>
+    </div>
+
+    <div class="callout green mt-2 fade-in">
+      <strong>Čo je HRV a prečo je dôležitá</strong>
+      Variabilita srdcového tepu (HRV) meria drobné rozdiely medzi jednotlivými údermi srdca. Vyššia HRV znamená, že tvoj nervový systém je v rovnováhe a telo zvláda záťaž. Subten si počas prvých týždňov vybuduje tvoju osobnú základňu — porovnáva ťa s tebou, nie s tabuľkovým priemerom.
+    </div>
+  </div>
+</section>
+
+<!-- HEALTH ALERTS -->
+<section class="section section-soft" id="zdravotne-upozornenia">
+  <div class="container">
+    <div class="metric-hero-card alerts fade-in">
+      <span class="metric-range">Free funkcia</span>
+      <h2>🚨 Zdravotné upozornenia</h2>
+      <p>Subten v tichosti sleduje kľúčové zdravotné ukazovatele z Apple Health a ozve sa len vtedy, keď sa niečo vymyká norme. Tri úrovne: informácia, varovanie a kritické upozornenie.</p>
+    </div>
+
+    <h3 class="fade-in">Prahové hodnoty</h3>
+    <div class="table-wrap mt-1 fade-in">
+      <table class="breakdown">
+        <thead>
+          <tr><th>Ukazovateľ</th><th>Prah</th><th>Úroveň</th></tr>
+        </thead>
+        <tbody>
+          <tr><td rowspan="2"><strong>SpO₂ (okysličenie krvi)</strong></td><td>pod 95 %</td><td><span class="badge amber">Varovanie</span></td></tr>
+          <tr><td>pod 92 %</td><td><span class="badge red">Kritické</span></td></tr>
+          <tr><td rowspan="2"><strong>Dychová frekvencia</strong></td><td>nad 24 dychov/min</td><td><span class="badge amber">Varovanie</span></td></tr>
+          <tr><td>pod 10 dychov/min</td><td><span class="badge amber">Varovanie</span></td></tr>
+          <tr><td rowspan="2"><strong>Pokojový tep</strong></td><td>nad 80 úderov/min</td><td><span class="badge amber">Varovanie</span></td></tr>
+          <tr><td>pod 40 úderov/min (bradykardia)</td><td><span class="badge">Informácia</span></td></tr>
+          <tr><td><strong>HRV</strong></td><td>pod 20 ms</td><td><span class="badge">Informácia</span></td></tr>
+          <tr><td><strong>Teplota zápästia</strong></td><td>odchýlka viac ako ±0,8 °C od základne</td><td><span class="badge">Informácia</span> / <span class="badge amber">Varovanie</span></td></tr>
+          <tr><td rowspan="2"><strong>Spánok</strong></td><td>menej ako 5 hodín</td><td><span class="badge">Informácia</span></td></tr>
+          <tr><td>menej ako 4 hodiny</td><td><span class="badge amber">Varovanie</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout red mt-2 fade-in">
+      <strong>Dôležité: Subten nie je lekár</strong>
+      Zdravotné upozornenia sú informačná pomôcka, nie lekárska diagnóza. Ak sa necítiš dobre alebo upozornenia pretrvávajú, vyhľadaj lekára. Subten nikdy nenahrádza odbornú zdravotnú starostlivosť.
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-dark text-center">
+  <div class="container">
+    <h2 class="section-title fade-in">Spoznaj svoje čísla</h2>
+    <p class="section-sub fade-in" style="margin-left:auto; margin-right:auto;">Sleep, Strain a Recovery Score sú súčasťou Premium plánu za €3,99/mesiac. Zdravotné upozornenia máš zadarmo.</p>
+    <div class="hero-actions fade-in">
+      <a href="index.html#app-store" class="btn btn-primary">Stiahnuť z App Store</a>
+      <a href="cennik.html" class="btn btn-light-outline">Pozrieť cenník</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">S</span>Subten</a>
+        <p class="footer-tagline">Tvoj osobný mentor pre výživu, tréning a regeneráciu. Vyrobené na Slovensku.</p>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="funkcie.html">Funkcie</a></li>
+          <li><a href="cennik.html">Cenník</a></li>
+          <li><a href="metriky.html">Metriky</a></li>
+          <li><a href="treningy.html">Tréningový generátor</a></li>
+          <li><a href="recepty.html">Knižnica receptov</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Podpora</h4>
+        <ul>
+          <li><a href="podpora.html">Podpora a FAQ</a></li>
+          <li><a href="vymazanie.html">Vymazanie dát</a></li>
+          <li><a href="mailto:smartqi621@gmail.com">smartqi621@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Právne</h4>
+        <ul>
+          <li><a href="sukromie.html">Ochrana súkromia</a></li>
+          <li><a href="podmienky.html">Podmienky používania</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Subten. Všetky práva vyhradené.</span>
+      <span>Apple, App Store a HealthKit sú ochranné známky spoločnosti Apple Inc.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

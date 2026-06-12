@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2CXNJZ2K3C.com.michalecerik.subten"],
+        "components": [
+          {
+            "/": "/treningy*",
+            "comment": "Training generator QR landing"
+          },
+          {
+            "/": "/recepty*",
+            "comment": "Recipe library QR landing"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["2CXNJZ2K3C.com.michalecerik.subten"]
+  }
+}
